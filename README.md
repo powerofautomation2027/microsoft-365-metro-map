@@ -2,34 +2,34 @@
 
 <h1>🚇 Microsoft Product Explorer</h1>
 
-<p><b>Microsoft 365 as a metro map, inside SharePoint.</b><br>
-People find the right tool, learn what it can do and ask for what is missing.</p>
+<p><b>Microsoft 365 as a metro map, inside SharePoint.</b><br>People find the right tool, learn what it can do and ask for what is missing.</p>
 
 <p>Created by <b>Kirolos</b> · <b>Power of Automation</b> ⚡</p>
 
-<p><kbd>&nbsp;No premium license&nbsp;</kbd> <kbd>&nbsp;One command to deploy&nbsp;</kbd> <kbd>&nbsp;Light and dark&nbsp;</kbd> <kbd>&nbsp;Accessible&nbsp;</kbd></p>
+<p><kbd>No premium license</kbd> <kbd>One command to deploy</kbd> <kbd>Light and dark</kbd> <kbd>Accessible</kbd></p>
+
+<table>
+<tr>
+<td align="center" width="240"><h3>🚇</h3><a href="https://powerofautomation2027.github.io/microsoft-365-metro-map/"><b>Open the showcase</b></a><br>The real design in full color</td>
+<td align="center" width="240"><h3>▶️</h3><a href="https://powerofautomation2027.github.io/microsoft-365-metro-map/docs/demo.html"><b>Try the live demo</b></a><br>Click through the app</td>
+<td align="center" width="240"><h3>📦</h3><a href="https://github.com/powerofautomation2027/microsoft-365-metro-map/raw/main/Microsoft-Product-Explorer-1.3.1%20%282%29.zip"><b>Download the solution</b></a><br>Script, app and sample data</td>
+</tr>
+</table>
 
 <table>
 <tr>
 <td align="center" width="180"><h2>19</h2>Microsoft products</td>
 <td align="center" width="180"><h2>68</h2>features explained</td>
-<td align="center" width="180"><h2>18</h2>products of other companies</td>
+<td align="center" width="180"><h2>18</h2>other products</td>
 <td align="center" width="180"><h2>4</h2>SharePoint lists</td>
 </tr>
 </table>
 
-<p><a href="#the-map">The map</a> · <a href="#a-look-inside">A look inside</a> · <a href="#how-it-works">How it works</a> · <a href="#deploy">Deploy</a> · <a href="#troubleshooting">Troubleshooting</a> · <a href="#run-it-day-to-day">Run it</a> · <a href="#develop">Develop</a></p>
-
 </div>
 
-> [!TIP]
-> **See the real design:** download this project and open [`docs/index.html`](docs/index.html) in a browser. It shows real
-> pieces of the app as HTML, without a single image file. [`docs/demo.html`](docs/demo.html) is the app itself with sample
-> content, ready to click through. GitHub shows only the source code of these two files.
+<h2>🗺️ The map</h2>
 
-## The map
-
-Every category is a line and every product a stop. This is the content you start with.
+<p>Every category is a line and every product a stop.</p>
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'git0':'#e03a2f','git1':'#1668d6','git2':'#0c9460','git3':'#f0a202','git4':'#b83aa6','git5':'#12a5b8','gitBranchLabel0':'#ffffff','gitBranchLabel1':'#ffffff','gitBranchLabel2':'#ffffff','gitBranchLabel3':'#17203a','gitBranchLabel4':'#ffffff','gitBranchLabel5':'#17203a','commitLabelFontSize':'14px','commitLabelColor':'#17203a','commitLabelBackground':'#fffdf7'},'gitGraph':{'mainBranchName':'Communicate','rotateCommitLabel':true,'parallelCommits':true}}}%%
@@ -66,272 +66,143 @@ gitGraph LR:
   commit id: "Copilot Studio"
 ```
 
-## A look inside
+<h2>✨ A look inside</h2>
 
-<sub>These are sketches in plain HTML, because GitHub does not show custom styling. The colors and icons are in the showcase page.</sub>
-
-### 🔎 One search for everything
+<h3>🔎 One search for everything</h3>
 
 <table>
-<tr><td colspan="3" width="800"><h3>What can Microsoft 365 do for you?</h3>🔎 &nbsp;<kbd>&nbsp;teams&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> &nbsp;<kbd>Ctrl</kbd> + <kbd>K</kbd></td></tr>
+<tr><td colspan="3" width="800"><b>What can Microsoft 365 do for you?</b><br><br>🔎 <kbd>teams</kbd> &nbsp; <kbd>Ctrl</kbd> + <kbd>K</kbd></td></tr>
 <tr><td>💬</td><td><b>Teams</b></td><td align="right">Product</td></tr>
 <tr><td>🤖</td><td>Publish to <b>Teams</b></td><td align="right">Feature in Copilot Studio</td></tr>
 <tr><td>🎫</td><td>Show Jira issues inside <b>Teams</b></td><td align="right">Request for Jira, under review</td></tr>
-<tr><td>💬</td><td>Hold an online meeting</td><td align="right">Goal in Teams</td></tr>
+<tr><td>📅</td><td>Hold an online meeting</td><td align="right">Goal in Teams</td></tr>
 </table>
 
-Products, features, tasks and requests are suggested while you type. Search understands “how to share a file”, forgives a
-typing mistake and lights up the matching stops on the map. Choosing a request takes you straight to it.
+<p>Finds products, features, tasks and requests while you type, and forgives typing mistakes.</p>
 
-### 👋 It knows whose page it is
+<h3>👋 Your own requests first</h3>
 
 <table>
 <tr>
-<td width="240" valign="top"><b>Hi Sam, you have 2 open requests and 1 update</b><br><br><ins>See all 2 of mine</ins></td>
-<td width="280" valign="top"><b>Approval template for purchase requests</b><br><kbd>📅 Planned, updated</kbd> &nbsp;●━●━●━○<br>Answer: Good idea. We start in spring.</td>
-<td width="280" valign="top"><b>Sign contracts online</b><br><kbd>◎ New</kbd> &nbsp;●━○━○━○<br>Waiting for an answer</td>
+<td width="240" valign="top"><b>Hi Sam, you have 2 open requests and 1 update</b></td>
+<td width="280" valign="top"><b>Approval template for purchase requests</b><br><kbd>📅 Planned, updated</kbd> ●━●━●━○<br>Answer: Good idea. We start in spring.</td>
+<td width="280" valign="top"><b>Sign contracts online</b><br><kbd>◎ New</kbd> ●━○━○━○<br>Waiting for an answer</td>
 </tr>
 </table>
 
-People who sent requests see their own first, as soon as the page opens. What changed since their last visit is marked *updated*.
+<p>The app knows who is signed in and marks what changed since their last visit.</p>
 
-### 🗺️ Browse line by line
-
-<h4>🟥 Communicate line</h4>
-<table>
-<tr>
-<td valign="top" width="200"><b>◉ Teams</b><br>Chat, meet and work together<br><br>✅ Included · 4 features</td>
-<td valign="top" width="200"><b>◉ Outlook</b><br>Email and calendar<br><br>✅ Included · 4 features</td>
-<td valign="top" width="200"><b>◉ Viva Engage</b><br>Communities across the company<br><br>✅ Included · 3 features</td>
-</tr>
-</table>
-
-<h4>🟦 Store and share line</h4>
-<table>
-<tr>
-<td valign="top" width="200"><b>◉ SharePoint</b><br>Team sites, pages and documents<br><br>✅ Included · 4 features</td>
-<td valign="top" width="200"><b>◉ OneDrive</b><br>Your own work files, anywhere<br><br>✅ Included · 4 features</td>
-<td valign="top" width="200"><b>◉ Lists</b><br>Track information as a team<br><br>✅ Included · 4 features</td>
-</tr>
-</table>
-
-<h4>🟩 Create line</h4>
-<table>
-<tr>
-<td valign="top" width="200"><b>◉ Word</b><br>Write professional documents<br><br>✅ Included · 4 features</td>
-<td valign="top" width="200"><b>◉ Excel</b><br>Work with numbers and tables<br><br>✅ Included · 4 features</td>
-<td valign="top" width="200"><b>◉ PowerPoint</b><br>Tell your story in slides<br><br>✅ Included · 3 features</td>
-<td valign="top" width="200"><b>◉ OneNote</b><br>Your digital notebook<br><br>✅ Included · 3 features</td>
-<td valign="top" width="200"><b>◉ Loop</b><br>Content that stays in sync<br><br>✅ Included · 3 features</td>
-</tr>
-</table>
-
-<h4>🟨 Plan and organize line</h4>
-<table>
-<tr>
-<td valign="top" width="200"><b>◉ Planner</b><br>Plan work and track tasks<br><br>🟠 Partly premium · 4 features</td>
-<td valign="top" width="200"><b>◉ Forms</b><br>Surveys and quizzes in minutes<br><br>✅ Included · 3 features</td>
-<td valign="top" width="200"><b>◉ Bookings</b><br>Let people book time with you<br><br>✅ Included · 3 features</td>
-</tr>
-</table>
-
-<h4>🟪 Automate and build line</h4>
-<table>
-<tr>
-<td valign="top" width="200"><b>◉ Power Automate</b><br>Let repetitive work do itself<br><br>🟠 Partly premium · 5 features</td>
-<td valign="top" width="200"><b>◉ Power Apps</b><br>Build apps without heavy coding<br><br>🟠 Partly premium · 4 features</td>
-<td valign="top" width="200"><b>◉ Power BI</b><br>Turn data into interactive reports<br><br>🔶 Separate license · 3 features</td>
-</tr>
-</table>
-
-<h4>🔷 AI line</h4>
-<table>
-<tr>
-<td valign="top" width="200"><b>◉ Microsoft 365 Copilot</b><br>Your AI assistant at work<br><br>🔶 Separate license · 3 features</td>
-<td valign="top" width="200"><b>◉ Copilot Studio</b><br>Build your own AI agents<br><br>🔶 Separate license · 3 features</td>
-</tr>
-</table>
-
-Prefer to start from a task? **I want to…** lists goals such as “share a file” instead of product names. **Compare** puts up to
-three products side by side.
-
-### ✋ Request a feature
+<h3>✋ Request a feature</h3>
 
 <table>
 <tr>
-<td valign="top" width="400"><b>① Which product is it about?</b><br><br><kbd>Microsoft</kbd> <kbd><b>▣ Other companies</b></kbd> <kbd>Not listed</kbd><br><br><kbd>Adobe Acrobat</kbd> <kbd>Adobe Creative Cloud</kbd> <kbd>Canva</kbd> <kbd>Figma</kbd> <kbd>Miro</kbd> <kbd>DocuSign</kbd> <kbd>Zoom</kbd> <kbd>Slack</kbd> <kbd>Webex</kbd> <kbd>Jira</kbd> <kbd>Confluence</kbd> <kbd>Asana</kbd> <kbd>ServiceNow</kbd> <kbd>Zendesk</kbd> <kbd>Salesforce</kbd> <kbd>SAP</kbd> <kbd>Workday</kbd> <kbd>Tableau</kbd></td>
-<td valign="top" width="400"><b>② What would help you?</b><br><br><kbd>＋ New feature</kbd> <kbd>↑ Improvement</kbd> <kbd>🔑 Access or license</kbd> <kbd>📖 Training</kbd><br><br>Short title, description and who benefits. Similar requests are shown first, so people do not ask twice.</td>
+<td valign="top" width="400"><b>① Which product is it about?</b><br><br><kbd>Microsoft</kbd> <kbd>Other companies</kbd> <kbd>Not listed</kbd><br><br>Teams, Excel, Jira, Zoom, Slack, Salesforce, Adobe and more</td>
+<td valign="top" width="400"><b>② What would help you?</b><br><br><kbd>New feature</kbd> <kbd>Improvement</kbd> <kbd>Access or license</kbd> <kbd>Training</kbd><br><br>Similar requests are shown first, so people do not ask twice.</td>
 </tr>
-<tr><td colspan="2" align="center"><br><b>New</b> ●━━━━━ <b>Under review</b> ●━━━━━ <b>Planned</b> ●━━━━━ <b>Done</b> ◎<br><br></td></tr>
+<tr><td colspan="2" align="center"><b>New</b> ●━━━━ <b>Under review</b> ●━━━━ <b>Planned</b> ●━━━━ <b>Done</b> ◎</td></tr>
 </table>
 
-You set the status and write the answer in a SharePoint list. People see both in the app.
-
-### ♿ Readable for everyone
+<h3>♿ Readable for everyone</h3>
 
 <table>
-<tr><td align="center" width="200">☀️<br><b>Light</b></td><td align="center" width="200">🌙<br><b>Dark</b></td><td align="center" width="200">◐<br><b>High contrast</b><br>light and dark</td><td align="center" width="200">🔠<br><b>Larger text</b><br>two sizes</td></tr>
+<tr>
+<td align="center" width="160">☀️<br><b>Light</b></td>
+<td align="center" width="160">🌙<br><b>Dark</b></td>
+<td align="center" width="160">◐<br><b>High contrast</b></td>
+<td align="center" width="160">🔠<br><b>Larger text</b></td>
+<td align="center" width="160">⌨️<br><b>Full keyboard use</b></td>
+</tr>
 </table>
 
-The app works fully with a keyboard, announces results to screen readers and can reduce motion. It respects the motion and
-contrast settings of Windows, and remembers each person's choices in their browser.
-
-## How it works
-
-```mermaid
-flowchart LR
-  A["Content owners"] -->|edit| L
-  subgraph S["Your SharePoint site"]
-    L[("4 lists<br/>products, features,<br/>other products, requests")]
-    P["Product-Explorer page<br/>with the app"]
-  end
-  L <-->|"on open, every 5 minutes,<br/>on Refresh"| P
-  P --> U["Everyone<br/>search, compare, request"]
-  D["Deploy script"] -.->|creates| S
-```
-
-**No premium license.** The app is a SharePoint Framework web part that reads SharePoint lists as the signed-in person. It does
-not use Power Apps, Dataverse or premium connectors. People only need SharePoint access from their Microsoft 365 plan.
-
-## Deploy
+<h2>⚙️ How it works</h2>
 
 <table>
-<tr><th width="400">On a new, separate site</th><th width="400">On a site you already have</th></tr>
-<tr><td valign="top">The script creates <code>/sites/microsoft-product-explorer</code> and makes the app its home page.</td><td valign="top">The script adds the lists and one page. The home page and the menu stay as they are.</td></tr>
+<tr>
+<td align="center" width="260"><b>1. You edit a list</b><br>Products, features and requests live in SharePoint lists</td>
+<td align="center" width="260"><b>2. The app syncs</b><br>When it opens, every 5 minutes and on Refresh</td>
+<td align="center" width="260"><b>3. People explore</b><br>They search, compare, learn and send requests</td>
+</tr>
 </table>
 
-Download or clone this project and open PowerShell in its folder.
+<p><b>No premium license.</b> It is a SharePoint Framework web part. It does not use Power Apps, Dataverse or premium connectors.</p>
 
-**New site**
+<h2>🚀 Deploy</h2>
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\Deploy-ProductExplorer.ps1 -Tenant contoso
-```
+<ol>
+<li><a href="https://github.com/powerofautomation2027/microsoft-365-metro-map/raw/main/Microsoft-Product-Explorer-1.3.1%20%282%29.zip">Download the solution</a> and extract the whole ZIP file.</li>
+<li>Open PowerShell in the extracted <code>Microsoft-Product-Explorer</code> folder.</li>
+<li>Run one of these commands as a SharePoint Administrator. Replace <code>contoso</code> with your tenant name.</li>
+</ol>
 
-**Existing site**
+<p><b>On a new, separate site</b></p>
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\Deploy-ProductExplorer.ps1 -SiteUrl https://contoso.sharepoint.com/sites/intranet
-```
+<pre><code>powershell -ExecutionPolicy Bypass -File .\Deploy-ProductExplorer.ps1 -Tenant contoso</code></pre>
 
-`contoso` is the first part of your SharePoint address (`https://contoso.sharepoint.com`). You can also double-click
-`Deploy.cmd`; it asks for the address. The Entra tenant is found automatically; pass `-EntraTenant <tenant id>` only if that fails.
+<p><b>On a site you already have</b> (the home page and menu stay as they are)</p>
 
-**Who can run it:** a **SharePoint Administrator** who is also a site administrator of the app catalog (Apps) site.
-The very first run also creates an app registration and asks to approve it, which needs a **Global Administrator**
-or **(Cloud) Application Administrator**. If those are two people, let the second one run it once, or create the
-app registration yourself and pass `-ClientId`.
+<pre><code>powershell -ExecutionPolicy Bypass -File .\Deploy-ProductExplorer.ps1 -SiteUrl https://contoso.sharepoint.com/sites/intranet</code></pre>
 
-The script:
-
-1. installs PowerShell 7 (through winget) and PnP.PowerShell 3.1 or later if they are missing. An installed
-   PnP.PowerShell 3.x is used as it is
-2. creates one Entra app registration on the first run, so PnP.PowerShell can sign in as you. It has delegated
-   `AllSites.FullControl` and no secret. Expect the browser to open three times on the first run (sign in, approve, sign in)
-   and once on later runs
-3. creates the site `/sites/microsoft-product-explorer`, or uses the existing one in `-SiteUrl`
-4. creates four lists and fills them: 19 Microsoft products, 68 features, 18 third-party products and 6 sample requests.
-   Site visitors get permission to add requests, but not to change or delete any
-5. publishes the app to the tenant app catalog
-6. creates and publishes the page `Product-Explorer` with the app on it (full width on a communication site).
-   It becomes the home page only if the script created the site. A page of that name with your own content is
-   never changed
-
-**You can run it again at any time**, also after an error: it continues where it stopped, adds what is missing,
-keeps your edits and never deletes anything. Every run writes a log file to the `logs` folder next to the script and
-prints its name at the end. The log has no passwords or tokens in it; attach it when you ask for help.
-
-| Option | What it does |
-|---|---|
-| `-SiteUrl` | Install on a site you already have (see below) |
-| `-ShareWithEveryone` | Give everyone in the organization read access to the whole site. Without it, only people with access to the site can open the app |
-| `-NoSampleRequests` | Create the request list empty |
-| `-UpdateContent` | Reset the shipped rows to the text in `provisioning/content.json`. Rows you added stay |
-| `-ClientId` | Use an existing Entra app instead of creating one. It is remembered in `.deploy-state` |
-| `-EntraTenant` | Entra tenant id or domain, if it is not found automatically |
-| `-Build` | Rebuild the package from source first (needs Node.js 22) |
-
-A new app can take several minutes to become available. The script waits up to 10 minutes; if it stops there, run it again.
+<p>The script creates the lists, sample data, app and page. You can run it again at any time: it continues where it stopped, keeps your edits and deletes nothing.</p>
 
 <details>
-<summary><b>What exactly happens on an existing site</b></summary>
-
-<br>
-
-You can paste the address of any page or list in that site. You must be an owner of it. The script adds four lists, the
-page `SitePages/Product-Explorer.aspx` and a permission level called *Submit Requests*. It does not create a site, and
-it does not change the home page, the navigation or anything else. If the address is wrong, or the site already uses one
-of the list names for something else, it stops before changing the site. Subsites are not supported.
-
-Every site you install on gets its own lists, so products and requests are not shared between them.
-
+<summary><b>Before the first run</b></summary>
+<ul>
+<li>The first run creates one Entra app registration. A Global Administrator or (Cloud) Application Administrator approves it.</li>
+<li>Your tenant needs a SharePoint app catalog, and you need to be a site administrator of it.</li>
+<li>If you are asked to temporarily allow scripts on the app catalog, answer <b>Y</b>.</li>
+</ul>
 </details>
-
-### Troubleshooting
 
 <details>
-<summary><b>Show common errors and what to do</b></summary>
-
-<br>
-
-On an error the script names the step, shows the full message and says what to do. The most common ones:
-
-| Message contains | Cause | What to do |
-|---|---|---|
-| `AADSTS65001`, "Need admin approval" | The app registration is not approved | A Global or (Cloud) Application Administrator opens Entra admin center > App registrations > *Product Explorer Deployment (PnP PowerShell)* > API permissions > **Grant admin consent**. Run again |
-| `application with name ... already exists` | An earlier run created the app registration but stopped before saving its id | Copy its *Application (client) ID* from Entra admin center > App registrations and run again with `-ClientId <id>` |
-| `AADSTS700016` | The app registration is brand new, or the remembered id is wrong | Wait a few minutes and run again. If it stays, delete the `.clientid` file in `.deploy-state` or pass `-ClientId` |
-| `AADSTS90002`, tenant not found | Wrong tenant name or id, or signed in with an account of another tenant | Check `-Tenant`; pass `-EntraTenant <tenant id>` (Entra admin center > Overview) |
-| `no app catalog` | The tenant never used the Apps site | Open SharePoint admin center > More features > Apps > Open once, wait a few minutes, run again |
-| "app catalog did not accept the package" | You are not a site administrator of the Apps site, or you answered No to the question about scripts | SharePoint admin center > Active sites > Apps site > Membership: add yourself as site admin. Answer **Y** if asked to temporarily allow scripts |
-| `Access denied`, `401`, `403`, `unauthorized` | Not a SharePoint Administrator, or no owner of the site in `-SiteUrl` | Sign in with the right account |
-| `Could not load file or assembly`, "already loaded" | Another PnP.PowerShell version is loaded in the same window | Close all PowerShell windows and start `Deploy.cmd` |
-| `You cannot host text controls inside a one column full width section` | An older copy of the script published the page in a way PnP.PowerShell refuses | Run the current script again: it publishes the page it left behind and makes it the home page |
-| "The app could not be put on the page" | SharePoint refused both page layouts | The app itself is installed. Open the page, choose Edit, select **+**, pick *Microsoft Product Explorer*, then Publish |
-| "SharePoint is still activating the app" | The app needs longer than 10 minutes to appear | Run again; the script finishes the page it started |
-
+<summary><b>Options</b></summary>
+<table>
+<tr><th>Option</th><th>What it does</th></tr>
+<tr><td><code>-SiteUrl</code></td><td>Install on a site you already have</td></tr>
+<tr><td><code>-ShareWithEveryone</code></td><td>Give everyone in the organization read access to the whole site</td></tr>
+<tr><td><code>-NoSampleRequests</code></td><td>Create the request list empty</td></tr>
+<tr><td><code>-UpdateContent</code></td><td>Reset the sample rows to their original text</td></tr>
+<tr><td><code>-ClientId</code></td><td>Use an Entra app you already have</td></tr>
+<tr><td><code>-EntraTenant</code></td><td>Tenant ID or domain, if it is not found automatically</td></tr>
+</table>
 </details>
 
-## Run it day to day
+<details>
+<summary><b>Troubleshooting</b></summary>
+<table>
+<tr><th>Message</th><th>What to do</th></tr>
+<tr><td>Need admin approval</td><td>An administrator opens the app registration in Entra and selects <b>Grant admin consent</b></td></tr>
+<tr><td>No app catalog</td><td>Open SharePoint admin center, More features, Apps once. Wait a few minutes and run again</td></tr>
+<tr><td>Access denied</td><td>Sign in as a SharePoint Administrator who is also an owner of the site</td></tr>
+<tr><td>Still activating the app</td><td>Run the script again. It finishes the page it started</td></tr>
+</table>
+<p>Every run saves a log file in the <code>logs</code> folder.</p>
+</details>
 
-### Change the content
+<h2>🛠️ Run it day to day</h2>
 
-People who can edit the lists see **Edit products** and **Edit features** in the app. The app checks the lists when it
-opens, every 5 minutes and when someone selects **Refresh**.
+<ul>
+<li><b>Change content:</b> select <b>Edit products</b> or <b>Edit features</b> in the app.</li>
+<li><b>Hide something:</b> turn off <b>Show in app</b> for that row.</li>
+<li><b>Answer a request:</b> select <b>Manage requests</b>, then set <b>Status</b> and <b>Answer</b>.</li>
+<li><b>Before you go live:</b> delete the sample requests and check the license labels against your own plan.</li>
+<li><b>Good to know:</b> everyone who can open the site can read all requests.</li>
+</ul>
 
-- **Goals** (products): one per line. They fill the *I want to…* tab.
-- **Status** (features): *Preview* and *Coming soon* appear under *What's new*.
-- **Release date** (features): appears under *What's new* for 90 days.
-- **Show in app**: turn it off to hide a row without deleting it.
-- **Icon image** (products): link to an official product icon. Otherwise the app draws an icon in the product's color
-  that fits its name or description; if nothing fits, it shows the letters from **Icon text**.
+<h2>📁 What is in this repository</h2>
 
-To hide a shipped row, use *Show in app*. If you delete it, the next run of the script adds it again.
-
-### Handle requests
-
-Select **Manage requests** in the app, or open the *Feature Requests* list. Set **Status** and write an **Answer**; people see
-both in the app. Everyone who can open the site can read all requests: the personal summary only decides what is shown
-first, it does not hide anything. The app shows no names with requests. It always loads a person's own requests, however
-old, plus the newest 200 of everyone. To mark what changed, the browser remembers the request numbers a person has seen
-with a short checksum, per site and person; no request text is stored. To be notified about new ones, open the list and choose
-*Automate > Rules*. The sample requests are marked in their answer; delete them when you go live.
-
-License labels are a general guide. Check them against your own plan and correct them in the lists.
-
-## Develop
-
-```bash
-npm ci
-npm run package   # build, and refresh package/microsoft-product-explorer.sppkg
-npm run preview   # writes preview/preview.html, the real web part with sample content
-npm run docs      # refreshes docs/index.html and docs/demo.html (needs Playwright with Chromium)
-```
-
-Raise the version in `package.json` and `config/package-solution.json` before you publish a change.
+<table>
+<tr><th>File</th><th>What it is</th></tr>
+<tr><td><a href="https://github.com/powerofautomation2027/microsoft-365-metro-map/raw/main/Microsoft-Product-Explorer-1.3.1%20%282%29.zip">Microsoft-Product-Explorer-1.3.1 (2).zip</a></td><td>The whole solution, with source code</td></tr>
+<tr><td><a href="docs/index.html">docs/index.html</a></td><td>Code of the showcase page</td></tr>
+<tr><td><a href="docs/docs/demo.html">docs/docs/demo.html</a></td><td>Code of the live demo</td></tr>
+</table>
 
 <div align="center">
+
 <h3>🎆 Happy New Year! 🎆</h3>
+
 <p>Created by <b>Kirolos</b> · <b>Power of Automation</b> ⚡</p>
-<sub>This project is not affiliated with Microsoft. Product names belong to their owners.</sub>
+
+<p>This project is not affiliated with Microsoft. Product names belong to their owners.</p>
+
 </div>
